@@ -214,7 +214,7 @@ server.registerTool(
       "Find the email addresses YouTube channels publish in plain text on their about page or linked website, with the source of each. Takes channels or a search term with a subscriber range. No login. A channel with no published address is free.",
     annotations: {
       title: "Find YouTube channel emails",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
