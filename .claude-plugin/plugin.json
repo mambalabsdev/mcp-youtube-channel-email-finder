@@ -1,0 +1,47 @@
+{
+  "name": "mamba-youtube-channel-email-finder",
+  "displayName": "YouTube Channel Email Finder",
+  "version": "1.0.3",
+  "description": "MCP server for YouTube Channel Email Finder. Email addresses channels publish on their about page or linked website, with the source of each. No login. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/youtube-channel-email-finder",
+  "repository": "https://github.com/mambalabsdev/mcp-youtube-channel-email-finder",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "youtube",
+    "email",
+    "creators",
+    "influencers",
+    "outreach"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/youtube-channel-email-finder",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-youtube-channel-email-finder/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-youtube-channel-email-finder": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-youtube-channel-email-finder@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
